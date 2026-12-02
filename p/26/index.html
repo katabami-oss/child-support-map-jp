@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>京都府の障害児支援マップ（非公式）｜子ども1万人あたり指定件数</title>
+<meta name="description" content="個人作成の非公式マップ。京都府の36市区町村ごとに、児童発達支援・放課後等デイサービスなど障害児支援の指定件数を子ども（0〜19歳）1万人あたりで比較。事業所 2026年9月末時点。">
+<meta property="og:title" content="京都府の障害児支援マップ（非公式）｜子ども1万人あたり指定件数">
+<meta property="og:description" content="個人作成の非公式マップ。京都府の36市区町村ごとに、児童発達支援・放課後等デイサービスなど障害児支援の指定件数を子ども（0〜19歳）1万人あたりで比較。事業所 2026年9月末時点。">
+<meta property="og:url" content="https://katabami-oss.github.io/child-support-map-jp/p/26/">
+<link rel="canonical" href="https://katabami-oss.github.io/child-support-map-jp/p/26/">
+<link rel="alternate" type="text/csv" href="../../csv/26.csv" title="市区町村別データ（CSV）">
+<link rel="describedby" href="../../llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "@id": "https://katabami-oss.github.io/child-support-map-jp/p/26/", "url": "https://katabami-oss.github.io/child-support-map-jp/p/26/", "name": "京都府の障害児支援マップ（非公式）｜子ども1万人あたり指定件数", "description": "個人が作成した非公式のデータ。京都府の36市区町村ごとに、児童発達支援・放課後等デイサービスなど障害児支援の指定件数を子ども（0〜19歳）1万人あたりで比較。事業所 2026年9月末時点。", "inLanguage": "ja", "spatialCoverage": "京都府", "temporalCoverage": "2026-09-30", "keywords": ["障害児支援", "児童発達支援", "放課後等デイサービス", "保育所等訪問支援", "障害児相談支援", "オープンデータ", "京都府"], "creator": {"@type": "Person", "name": "方喰 醇", "alternateName": "katabami-oss", "url": "https://github.com/katabami-oss"}, "license": ["https://creativecommons.org/licenses/by/4.0/", "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"], "isAccessibleForFree": true, "variableMeasured": ["児童発達支援の指定件数", "放課後等デイサービスの指定件数", "保育所等訪問支援の指定件数", "居宅訪問型児童発達支援の指定件数", "障害児相談支援の指定件数", "子ども人口（0〜19歳）", "子ども1万人あたり指定件数"], "isBasedOn": ["https://www.wam.go.jp/content/wamnet/pcpub/top/sfkopendata/", "https://www.soumu.go.jp/main_content/000892953.xlsx", "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2025.html"], "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://katabami-oss.github.io/child-support-map-jp/csv/26.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://katabami-oss.github.io/child-support-map-jp/data/26.json"}]}</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#545d68,#9aa7ad);--rule:light-dark(#dfe3e6,#2f4249);--panel:light-dark(#f4f7f7,#132024);--t1:light-dark(#d7ecea,#2a4f53);--t2:light-dark(#9fd0cb,#2f6f72);--t3:light-dark(#5aa9a3,#3c9497);--t4:light-dark(#1f7f7d,#62c2bf);--t5:light-dark(#0b5d63,#a6ebe5);--zero:#c1121f;--dot:light-dark(#14161a,#f2f5f6);--acc:light-dark(#0b5d63,#8fe0da);--line:light-dark(#ffffff,#3d545c)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;margin:0;overflow-x:clip}
+a{color:var(--acc)}
+.wrap{max-width:1280px;margin:0 auto;padding-left:max(16px,4vw,env(safe-area-inset-left,0px));padding-right:max(16px,4vw,env(safe-area-inset-right,0px))}
+header.top{border-bottom:1px solid var(--rule);padding-block:10px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.brand{font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
+.unoff{font-weight:400;font-size:12px;color:var(--mute);margin-left:4px}
+.pick{display:flex;align-items:center;gap:8px;margin-left:auto;font-size:14px}
+select{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
+h1{font-size:clamp(21px,3vw,34px);line-height:1.3;margin:16px 0 4px;font-weight:700}
+.nw{white-space:nowrap}
+.sub{color:var(--mute);font-size:13px;margin:0 0 12px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0 8px}
+.stats div{background:var(--panel);border-radius:6px;padding:8px 12px}
+.stats span{display:block;font-size:12px;color:var(--mute)}
+.stats strong{font-size:clamp(18px,2.4vw,26px);font-variant-numeric:tabular-nums;white-space:nowrap}
+.stats em{font-style:normal;font-size:13px;margin-left:2px}
+.stats small{display:block;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chips button{font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:40px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--t5);border-color:var(--t5);color:var(--bg)}
+.grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;align-items:start}
+.fig{position:relative;height:420px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y pinch-zoom}
+svg text{paint-order:stroke;stroke:var(--bg);stroke-width:3px;font-size:13px;font-weight:700;fill:var(--ink);pointer-events:none}
+.muni{stroke:var(--line);stroke-width:.6;cursor:pointer}
+.muni.sel{stroke:var(--acc);stroke-width:2.4}
+.legend{margin:6px 0 0;font-size:12px;color:var(--mute)}
+.lbar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));height:12px;border-radius:2px;overflow:hidden}
+.lnum{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));font-variant-numeric:tabular-nums}
+.lnum span{text-align:center;white-space:nowrap}
+.src{font-size:12px;color:var(--mute);margin:6px 0 0}
+.tools{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;margin:4px 0 0;align-items:center}
+.tools label{display:flex;gap:6px;align-items:center;min-height:44px}
+.rankhead,.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.4em 3.6em;gap:8px;align-items:center}
+.rankhead{font-size:12px;color:var(--mute);padding:4px 2px;border-bottom:1px solid var(--rule)}
+.rank{max-height:min(78vh,760px);overflow-y:auto;scrollbar-gutter:stable}
+.rankhead{overflow-y:hidden;scrollbar-gutter:stable}
+.row{padding:6px 2px;border-bottom:1px solid var(--rule);font-size:14px;cursor:pointer;width:100%;background:none;border-left:0;border-right:0;border-top:0;color:inherit;font-family:inherit;text-align:left;min-height:40px}
+.row.pref{background:var(--panel);font-weight:600;position:sticky;top:0;z-index:1}
+.row.sel{outline:2px solid var(--acc);outline-offset:-2px}
+.row b{font-weight:inherit;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:10px;background:var(--t4);border-radius:2px}
+.bar.z{background:none;border:1px dashed var(--zero);width:10px!important}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.more{font:inherit;font-size:14px;margin:8px 0;padding:8px 14px;min-height:44px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer;display:none}
+.gap{font-size:12px;color:var(--mute);padding:4px 2px;border-bottom:1px solid var(--rule)}
+.detail{margin-top:16px;border-top:2px solid var(--ink);padding-top:12px}
+.detail h2{font-size:22px;margin:0 0 2px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:8px;margin:10px 0 14px}
+.figs div{background:var(--panel);border-radius:6px;padding:8px 12px}
+.figs span{display:block;font-size:12px;color:var(--mute)}
+.figs strong{font-size:22px;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+caption{text-align:left;font-size:13px;color:var(--mute);padding-bottom:6px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;border:1px solid var(--rule);border-radius:4px;padding:0 6px;margin:0 4px 3px 0;white-space:nowrap}
+details{margin-top:24px;border-top:1px solid var(--rule);padding-top:6px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+footer{margin-top:32px;border-top:1px solid var(--rule);padding-block:16px 40px;font-size:13px;color:var(--mute)}
+footer p{margin:0 0 8px}
+.dl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:10px 0}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}.figwrap{margin-inline:calc(-1*max(16px,4vw))}.grid>div>.legend,.grid>div>.tools,.grid>div>.src{padding-inline:max(16px,4vw)}.rank{max-height:none}.rank.short .row.mid{display:none}.more{display:block}.rank:not(.short) .gap{display:none}}
+@media(min-width:861px){.gap{display:none}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px;flex:none}.rankhead,.row{grid-template-columns:7em minmax(0,1fr) 4.2em 3.4em}}
+</style>
+</head>
+<body data-pref="26" data-root="../../">
+<header class="top wrap">
+  <a class="brand" href="../../index.html">障害児支援マップ<span class="unoff">（非公式・個人作成）</span></a>
+  <label class="pick">都道府県<select id="pref" aria-label="都道府県を選ぶ"><option value="">全国（都道府県の比較）</option><optgroup label="北海道・東北"><option value="01">北海道</option><option value="02">青森県</option><option value="03">岩手県</option><option value="04">宮城県</option><option value="05">秋田県</option><option value="06">山形県</option><option value="07">福島県</option></optgroup><optgroup label="関東"><option value="08">茨城県</option><option value="09">栃木県</option><option value="10">群馬県</option><option value="11">埼玉県</option><option value="12">千葉県</option><option value="13">東京都</option><option value="14">神奈川県</option></optgroup><optgroup label="中部"><option value="15">新潟県</option><option value="16">富山県</option><option value="17">石川県</option><option value="18">福井県</option><option value="19">山梨県</option><option value="20">長野県</option><option value="21">岐阜県</option><option value="22">静岡県</option><option value="23">愛知県</option></optgroup><optgroup label="近畿"><option value="24">三重県</option><option value="25">滋賀県</option><option value="26" selected>京都府</option><option value="27">大阪府</option><option value="28">兵庫県</option><option value="29">奈良県</option><option value="30">和歌山県</option></optgroup><optgroup label="中国"><option value="31">鳥取県</option><option value="32">島根県</option><option value="33">岡山県</option><option value="34">広島県</option><option value="35">山口県</option></optgroup><optgroup label="四国"><option value="36">徳島県</option><option value="37">香川県</option><option value="38">愛媛県</option><option value="39">高知県</option></optgroup><optgroup label="九州・沖縄"><option value="40">福岡県</option><option value="41">佐賀県</option><option value="42">長崎県</option><option value="43">熊本県</option><option value="44">大分県</option><option value="45">宮崎県</option><option value="46">鹿児島県</option><option value="47">沖縄県</option></optgroup></select></label>
+</header>
+<main class="wrap">
+<!--MAIN-->
+  <h1 id="title">京都府の通所支援</h1>
+  <div class="stats" id="stats"><div><span>京都府全体</span><strong>16.5</strong><em>件</em><small>子ども1万人あたり</small></div><div><span>件数</span><strong>622</strong><em>件</em></div><div><span>最多</span><strong>31.4</strong><em>件</em><small>南丹市</small></div><div><span>0件の市区町村</span><strong>6</strong><em>か所</em></div></div>
+  <p class="sub" id="sub">通所（児童発達支援＋放課後等デイサービス）｜子ども＝0〜19歳｜事業所 2026年9月末・人口 2026年1月1日</p>
+  <div class="chips" id="chips" role="group" aria-label="サービスを選ぶ"></div>
+  <div class="grid">
+    <div>
+      <div class="figwrap"><div class="fig" id="fig"><svg id="map" aria-hidden="true"></svg></div></div>
+      <div class="legend" id="legend"></div>
+      <div class="tools"><label><input type="checkbox" id="dots" checked> 事業所の位置（約100m単位）</label><span class="src" style="margin:0">点は元データの座標、件数は住所の市区町村で集計</span><span id="offmap"></span></div>
+      <p class="src">出典：障害福祉サービス等情報公表システム（2026年9月末時点）・総務省 住民基本台帳人口（2026年1月1日現在）・国土数値情報（国土交通省）をもとに方喰 醇作成（非公式）</p>
+      <section class="detail" id="detail" aria-live="polite"></section>
+    </div>
+    <div>
+      <div class="rankhead"><span>市区町村</span><span></span><span class="num">1万人あたり</span><span class="num">件数</span></div>
+      <div class="rank short" id="rank"></div>
+      <button type="button" class="more" id="more"></button>
+    </div>
+  </div>
+  <details>
+    <summary>表でみる（全市区町村）</summary>
+    <div class="dl"><a href="../../csv/26.csv" download>市区町村別データ（CSV）</a><a href="../../data/26.json">市区町村別データ（JSON）</a></div>
+    <div class="scroll"><table class="stack"><caption>京都府の市区町村別 指定件数と子ども人口（事業所 2026年9月末時点・人口 2026年1月1日現在）。通所＝児童発達支援＋放課後等デイサービス、子ども＝0〜19歳</caption><thead><tr><th>全国地方公共団体コード</th><th>市区町村</th><th class="n">児童発達支援</th><th class="n">放課後等デイサービス</th><th class="n">保育所等訪問支援</th><th class="n">居宅訪問型児童発達支援</th><th class="n">障害児相談支援</th><th class="n">子ども人口（0〜19歳）</th><th class="n">通所 1万人あたり件数</th></tr></thead><tbody><tr><td data-l="コード">26101</td><td data-l="市区町村">京都市北区</td><td class="n" data-l="児童発達支援">10</td><td class="n" data-l="放課後等デイサービス">17</td><td class="n" data-l="保育所等訪問支援">4</td><td class="n" data-l="居宅訪問型児童発達支援">2</td><td class="n" data-l="障害児相談支援">8</td><td class="n" data-l="子ども人口">15,744</td><td class="n" data-l="通所 1万人あたり">17.1</td></tr><tr><td data-l="コード">26102</td><td data-l="市区町村">京都市上京区</td><td class="n" data-l="児童発達支援">7</td><td class="n" data-l="放課後等デイサービス">12</td><td class="n" data-l="保育所等訪問支援">1</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">5</td><td class="n" data-l="子ども人口">9,881</td><td class="n" data-l="通所 1万人あたり">19.2</td></tr><tr><td data-l="コード">26103</td><td data-l="市区町村">京都市左京区</td><td class="n" data-l="児童発達支援">10</td><td class="n" data-l="放課後等デイサービス">18</td><td class="n" data-l="保育所等訪問支援">2</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">6</td><td class="n" data-l="子ども人口">22,431</td><td class="n" data-l="通所 1万人あたり">12.5</td></tr><tr><td data-l="コード">26104</td><td data-l="市区町村">京都市中京区</td><td class="n" data-l="児童発達支援">9</td><td class="n" data-l="放課後等デイサービス">16</td><td class="n" data-l="保育所等訪問支援">2</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">6</td><td class="n" data-l="子ども人口">14,797</td><td class="n" data-l="通所 1万人あたり">16.9</td></tr><tr><td data-l="コード">26105</td><td data-l="市区町村">京都市東山区</td><td class="n" data-l="児童発達支援">3</td><td class="n" data-l="放課後等デイサービス">3</td><td class="n" data-l="保育所等訪問支援">2</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">2</td><td class="n" data-l="子ども人口">3,575</td><td class="n" data-l="通所 1万人あたり">16.8</td></tr><tr><td data-l="コード">26106</td><td data-l="市区町村">京都市下京区</td><td class="n" data-l="児童発達支援">5</td><td class="n" data-l="放課後等デイサービス">10</td><td class="n" data-l="保育所等訪問支援">1</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">4</td><td class="n" data-l="子ども人口">9,817</td><td class="n" data-l="通所 1万人あたり">15.3</td></tr><tr><td data-l="コード">26107</td><td data-l="市区町村">京都市南区</td><td class="n" data-l="児童発達支援">4</td><td class="n" data-l="放課後等デイサービス">11</td><td class="n" data-l="保育所等訪問支援">0</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">8</td><td class="n" data-l="子ども人口">14,429</td><td class="n" data-l="通所 1万人あたり">10.4</td></tr><tr><td data-l="コード">26108</td><td data-l="市区町村">京都市右京区</td><td class="n" data-l="児童発達支援">15</td><td class="n" data-l="放課後等デイサービス">39</td><td class="n" data-l="保育所等訪問支援">0</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">7</td><td class="n" data-l="子ども人口">28,007</td><td class="n" data-l="通所 1万人あたり">19.3</td></tr><tr><td data-l="コード">26109</td><td data-l="市区町村">京都市伏見区</td><td class="n" data-l="児童発達支援">14</td><td class="n" data-l="放課後等デイサービス">40</td><td class="n" data-l="保育所等訪問支援">3</td><td class="n" data-l="居宅訪問型児童発達支援">2</td><td class="n" data-l="障害児相談支援">15</td><td class="n" data-l="子ども人口">38,616</td><td class="n" data-l="通所 1万人あたり">14.0</td></tr><tr><td data-l="コード">26110</td><td data-l="市区町村">京都市山科区</td><td class="n" data-l="児童発達支援">5</td><td class="n" data-l="放課後等デイサービス">20</td><td class="n" data-l="保育所等訪問支援">2</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">5</td><td class="n" data-l="子ども人口">17,313</td><td class="n" data-l="通所 1万人あたり">14.4</td></tr><tr><td data-l="コード">26111</td><td data-l="市区町村">京都市西京区</td><td class="n" data-l="児童発達支援">9</td><td class="n" data-l="放課後等デイサービス">24</td><td class="n" data-l="保育所等訪問支援">2</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">8</td><td class="n" data-l="子ども人口">22,763</td><td class="n" data-l="通所 1万人あたり">14.5</td></tr><tr><td data-l="コード">26201</td><td data-l="市区町村">福知山市</td><td class="n" data-l="児童発達支援">3</td><td class="n" data-l="放課後等デイサービス">7</td><td class="n" data-l="保育所等訪問支援">1</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">4</td><td class="n" data-l="子ども人口">12,559</td><td class="n" data-l="通所 1万人あたり">8.0</td></tr><tr><td data-l="コード">26202</td><td data-l="市区町村">舞鶴市</td><td class="n" data-l="児童発達支援">3</td><td class="n" data-l="放課後等デイサービス">10</td><td class="n" data-l="保育所等訪問支援">2</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">7</td><td class="n" data-l="子ども人口">11,922</td><td class="n" data-l="通所 1万人あたり">10.9</td></tr><tr><td data-l="コード">26203</td><td data-l="市区町村">綾部市</td><td class="n" data-l="児童発達支援">1</td><td class="n" data-l="放課後等デイサービス">3</td><td class="n" data-l="保育所等訪問支援">1</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">3</td><td class="n" data-l="子ども人口">4,337</td><td class="n" data-l="通所 1万人あたり">9.2</td></tr><tr><td data-l="コード">26204</td><td data-l="市区町村">宇治市</td><td class="n" data-l="児童発達支援">10</td><td class="n" data-l="放課後等デイサービス">36</td><td class="n" data-l="保育所等訪問支援">6</td><td class="n" data-l="居宅訪問型児童発達支援">1</td><td class="n" data-l="障害児相談支援">17</td><td class="n" data-l="子ども人口">28,255</td><td class="n" data-l="通所 1万人あたり">16.3</td></tr><tr><td data-l="コード">26205</td><td data-l="市区町村">宮津市</td><td class="n" data-l="児童発達支援">1</td><td class="n" data-l="放課後等デイサービス">3</td><td class="n" data-l="保育所等訪問支援">1</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">3</td><td class="n" data-l="子ども人口">1,888</td><td class="n" data-l="通所 1万人あたり">21.2</td></tr><tr><td data-l="コード">26206</td><td data-l="市区町村">亀岡市</td><td class="n" data-l="児童発達支援">10</td><td class="n" data-l="放課後等デイサービス">25</td><td class="n" data-l="保育所等訪問支援">3</td><td class="n" data-l="居宅訪問型児童発達支援">2</td><td class="n" data-l="障害児相談支援">6</td><td class="n" data-l="子ども人口">14,020</td><td class="n" data-l="通所 1万人あたり">25.0</td></tr><tr><td data-l="コード">26207</td><td data-l="市区町村">城陽市</td><td class="n" data-l="児童発達支援">5</td><td class="n" data-l="放課後等デイサービス">18</td><td class="n" data-l="保育所等訪問支援">3</td><td class="n" data-l="居宅訪問型児童発達支援">1</td><td class="n" data-l="障害児相談支援">10</td><td class="n" data-l="子ども人口">10,960</td><td class="n" data-l="通所 1万人あたり">21.0</td></tr><tr><td data-l="コード">26208</td><td data-l="市区町村">向日市</td><td class="n" data-l="児童発達支援">9</td><td class="n" data-l="放課後等デイサービス">17</td><td class="n" data-l="保育所等訪問支援">2</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">4</td><td class="n" data-l="子ども人口">9,864</td><td class="n" data-l="通所 1万人あたり">26.4</td></tr><tr><td data-l="コード">26209</td><td data-l="市区町村">長岡京市</td><td class="n" data-l="児童発達支援">8</td><td class="n" data-l="放課後等デイサービス">22</td><td class="n" data-l="保育所等訪問支援">2</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">8</td><td class="n" data-l="子ども人口">14,859</td><td class="n" data-l="通所 1万人あたり">20.2</td></tr><tr><td data-l="コード">26210</td><td data-l="市区町村">八幡市</td><td class="n" data-l="児童発達支援">5</td><td class="n" data-l="放課後等デイサービス">18</td><td class="n" data-l="保育所等訪問支援">2</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">4</td><td class="n" data-l="子ども人口">10,124</td><td class="n" data-l="通所 1万人あたり">22.7</td></tr><tr><td data-l="コード">26211</td><td data-l="市区町村">京田辺市</td><td class="n" data-l="児童発達支援">13</td><td class="n" data-l="放課後等デイサービス">16</td><td class="n" data-l="保育所等訪問支援">5</td><td class="n" data-l="居宅訪問型児童発達支援">2</td><td class="n" data-l="障害児相談支援">5</td><td class="n" data-l="子ども人口">14,262</td><td class="n" data-l="通所 1万人あたり">20.3</td></tr><tr><td data-l="コード">26212</td><td data-l="市区町村">京丹後市</td><td class="n" data-l="児童発達支援">3</td><td class="n" data-l="放課後等デイサービス">5</td><td class="n" data-l="保育所等訪問支援">1</td><td class="n" data-l="居宅訪問型児童発達支援">1</td><td class="n" data-l="障害児相談支援">4</td><td class="n" data-l="子ども人口">7,113</td><td class="n" data-l="通所 1万人あたり">11.2</td></tr><tr><td data-l="コード">26213</td><td data-l="市区町村">南丹市</td><td class="n" data-l="児童発達支援">4</td><td class="n" data-l="放課後等デイサービス">9</td><td class="n" data-l="保育所等訪問支援">2</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">4</td><td class="n" data-l="子ども人口">4,146</td><td class="n" data-l="通所 1万人あたり">31.4</td></tr><tr><td data-l="コード">26214</td><td data-l="市区町村">木津川市</td><td class="n" data-l="児童発達支援">17</td><td class="n" data-l="放課後等デイサービス">21</td><td class="n" data-l="保育所等訪問支援">3</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">8</td><td class="n" data-l="子ども人口">16,272</td><td class="n" data-l="通所 1万人あたり">23.4</td></tr><tr><td data-l="コード">26303</td><td data-l="市区町村">乙訓郡大山崎町</td><td class="n" data-l="児童発達支援">0</td><td class="n" data-l="放課後等デイサービス">0</td><td class="n" data-l="保育所等訪問支援">0</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">0</td><td class="n" data-l="子ども人口">3,200</td><td class="n" data-l="通所 1万人あたり">0.0</td></tr><tr><td data-l="コード">26322</td><td data-l="市区町村">久世郡久御山町</td><td class="n" data-l="児童発達支援">0</td><td class="n" data-l="放課後等デイサービス">0</td><td class="n" data-l="保育所等訪問支援">0</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">0</td><td class="n" data-l="子ども人口">2,249</td><td class="n" data-l="通所 1万人あたり">0.0</td></tr><tr><td data-l="コード">26343</td><td data-l="市区町村">綴喜郡井手町</td><td class="n" data-l="児童発達支援">1</td><td class="n" data-l="放課後等デイサービス">1</td><td class="n" data-l="保育所等訪問支援">0</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">1</td><td class="n" data-l="子ども人口">871</td><td class="n" data-l="通所 1万人あたり">23.0</td></tr><tr><td data-l="コード">26344</td><td data-l="市区町村">綴喜郡宇治田原町</td><td class="n" data-l="児童発達支援">1</td><td class="n" data-l="放課後等デイサービス">1</td><td class="n" data-l="保育所等訪問支援">0</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">0</td><td class="n" data-l="子ども人口">1,238</td><td class="n" data-l="通所 1万人あたり">16.2</td></tr><tr><td data-l="コード">26364</td><td data-l="市区町村">相楽郡笠置町</td><td class="n" data-l="児童発達支援">0</td><td class="n" data-l="放課後等デイサービス">0</td><td class="n" data-l="保育所等訪問支援">0</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">0</td><td class="n" data-l="子ども人口">53</td><td class="n" data-l="通所 1万人あたり">0.0</td></tr><tr><td data-l="コード">26365</td><td data-l="市区町村">相楽郡和束町</td><td class="n" data-l="児童発達支援">0</td><td class="n" data-l="放課後等デイサービス">0</td><td class="n" data-l="保育所等訪問支援">0</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">0</td><td class="n" data-l="子ども人口">281</td><td class="n" data-l="通所 1万人あたり">0.0</td></tr><tr><td data-l="コード">26366</td><td data-l="市区町村">相楽郡精華町</td><td class="n" data-l="児童発達支援">2</td><td class="n" data-l="放課後等デイサービス">7</td><td class="n" data-l="保育所等訪問支援">0</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">2</td><td class="n" data-l="子ども人口">6,187</td><td class="n" data-l="通所 1万人あたり">14.5</td></tr><tr><td data-l="コード">26367</td><td data-l="市区町村">相楽郡南山城村</td><td class="n" data-l="児童発達支援">0</td><td class="n" data-l="放課後等デイサービス">0</td><td class="n" data-l="保育所等訪問支援">0</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">0</td><td class="n" data-l="子ども人口">179</td><td class="n" data-l="通所 1万人あたり">0.0</td></tr><tr><td data-l="コード">26407</td><td data-l="市区町村">船井郡京丹波町</td><td class="n" data-l="児童発達支援">0</td><td class="n" data-l="放課後等デイサービス">1</td><td class="n" data-l="保育所等訪問支援">0</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">1</td><td class="n" data-l="子ども人口">1,277</td><td class="n" data-l="通所 1万人あたり">7.8</td></tr><tr><td data-l="コード">26463</td><td data-l="市区町村">与謝郡伊根町</td><td class="n" data-l="児童発達支援">0</td><td class="n" data-l="放課後等デイサービス">0</td><td class="n" data-l="保育所等訪問支援">0</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">0</td><td class="n" data-l="子ども人口">223</td><td class="n" data-l="通所 1万人あたり">0.0</td></tr><tr><td data-l="コード">26465</td><td data-l="市区町村">与謝郡与謝野町</td><td class="n" data-l="児童発達支援">2</td><td class="n" data-l="放課後等デイサービス">3</td><td class="n" data-l="保育所等訪問支援">1</td><td class="n" data-l="居宅訪問型児童発達支援">0</td><td class="n" data-l="障害児相談支援">2</td><td class="n" data-l="子ども人口">2,590</td><td class="n" data-l="通所 1万人あたり">19.3</td></tr></tbody></table></div>
+  </details>
+<!--/MAIN-->
+</main>
+<footer class="wrap">
+  <p>指標：指定件数÷子ども人口（0〜19歳）×1万。通所＝児童発達支援＋放課後等デイサービス。1か所で複数サービスを行う事業所はサービスごとに1件。元データの重複行もそのまま1件ずつ。医療型児童発達支援（2024年4月に一元化）は児童発達支援に含める。市区町村は事業所の住所で集計、政令市は区単位。境界をまたぐ利用は反映なし。値は目安。</p>
+  <p>出典：障害福祉サービス等情報公表システム（<a href="https://www.wam.go.jp/content/wamnet/pcpub/top/sfkopendata/" rel="noopener">WAM NET オープンデータ</a>）2026年9月末時点をもとに方喰 醇作成。「【総計】令和8年住民基本台帳年齢階級別人口（市区町村別）」（総務省）（<a href="https://www.soumu.go.jp/main_content/000892953.xlsx" rel="noopener">xlsx</a>・2026年1月1日現在）を加工して作成。「国土数値情報（行政区域データ）」（国土交通省）（<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2025.html" rel="noopener">2025年版</a>）をもとに方喰 醇作成。</p>
+  <p>非公式。国・自治体・厚生労働省・総務省・国土交通省・独立行政法人福祉医療機構が作成・確認したものではない。作成：方喰 醇（katabami-oss）。コード：<a href="../../LICENSE">MIT</a>／データ：<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="noopener">CC BY 4.0</a>（WAM由来部分は<a href="https://www.wam.go.jp/content/wamnet/pcpub/syogai/shofukupubsys/shofukupubsys02.html" rel="noopener">障害福祉サービス等情報公表システム利用規約</a>〔PDL1.0準拠〕に従う。詳細は<a href="../../DATA-LICENSE.md">DATA-LICENSE.md</a>）。データ：<a href="../../llms.txt">llms.txt</a>・<a href="../../csv/prefectures.csv">都道府県別CSV</a></p>
+</footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ROOT=document.body.dataset.root,PC=document.body.dataset.pref;
+const MODES=[{k:'tsusho',l:'通所（児童発達支援＋放課後等デイサービス）',s:'通所支援',b:'通所（児発＋放デイ）',idx:[0,1]},{k:'jihatsu',l:'児童発達支援',s:'児童発達支援',idx:[0]},{k:'houde',l:'放課後等デイサービス',s:'放課後等デイサービス',idx:[1]},{k:'houmon',l:'保育所等訪問支援',s:'保育所等訪問支援',idx:[2]},{k:'soudan',l:'障害児相談支援',s:'障害児相談支援',idx:[4]},{k:'all',l:'全サービス（5サービス。居宅訪問型児童発達支援を含む）',s:'全サービス',idx:[0,1,2,3,4]}];
+const q=new URLSearchParams(location.search);
+let D,G,mode=MODES.find(m=>m.k===q.get('i'))||MODES[0],sel=q.get('m'),dots=true,lastW=0;
+const val=m=>mode.idx.reduce((a,i)=>a+m.c[i],0);
+const rate=m=>m.child?val(m)/m.child*1e4:0;
+const fr=r=>r===0?'0':r.toFixed(1),fmt=n=>n.toLocaleString('ja-JP');
+const live=()=>D.munis.filter(m=>!m.off);
+function cuts(){const v=live().map(rate).filter(x=>x>0).sort((a,b)=>a-b);if(!v.length)return[0,0,0,0];return[.2,.4,.6,.8].map(p=>v[Math.floor(p*(v.length-1))])}
+function col(r,c){if(r===0)return'var(--zero)';return`var(--t${c.filter(t=>r>t).length+1})`}
+function sync(){const u=new URLSearchParams();if(mode.k!=='tsusho')u.set('i',mode.k);if(sel)u.set('m',sel);const s=u.toString();history.replaceState(null,'',location.pathname+(s?'?'+s:''))}
+function bounds(){let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;const bb=r=>{let a=1e9,b=-1e9,c=1e9,d=-1e9;r.forEach(([x,y])=>{a=Math.min(a,x);b=Math.max(b,x);c=Math.min(c,y);d=Math.max(d,y)});return(b-a)*(d-c)};const ps=[];G.filter(g=>D.byCode[g.code]&&!D.byCode[g.code].off).forEach(g=>g.p.forEach(pl=>ps.push([pl[0],bb(pl[0])])));const big=Math.max(...ps.map(q=>q[1]));/* 本土から離れた小さな島（範囲の箱が最大の1/50未満）は範囲の計算から外す。描画はする */ps.filter(q=>q[1]>=big/50).forEach(([r])=>r.forEach(([x,y])=>{x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}));return{x0,x1,y0,y1,k:Math.cos((y0+y1)/2*Math.PI/180)}}
+function size(){const f=$('fig'),W=f.clientWidth;if(!W||W===lastW)return;lastW=W;const b=D.bb,asp=(b.y1-b.y0)/((b.x1-b.x0)*b.k);f.style.height=Math.round(Math.max(240,Math.min(W*asp+20,innerHeight*.72,760)))+'px'}
+function draw(){
+  const s=$('map'),W=s.clientWidth,H=s.clientHeight;if(!W||!H||!G)return;
+  const{x0,x1,y0,y1,k}=D.bb,pad=10,sc=Math.min((W-2*pad)/((x1-x0)*k),(H-2*pad)/(y1-y0));
+  const ox=(W-(x1-x0)*k*sc)/2,oy=(H-(y1-y0)*sc)/2,X=x=>ox+(x-x0)*k*sc,Y=y=>oy+(y1-y)*sc,P=(x,y)=>X(x).toFixed(1)+','+Y(y).toFixed(1);
+  const c=cuts();let h='',selPath='',lab='';
+  G.forEach(g=>{const m=D.byCode[g.code];if(!m||m.off)return;const d=g.p.map(pl=>pl.map(r=>'M'+r.map(([x,y])=>P(x,y)).join('L')+'Z').join('')).join('');
+    const e=`<path class="muni${g.code===sel?' sel':''}" data-c="${g.code}" d="${d}" fill="${col(rate(m),c)}"><title>${esc(m.name)} ${fr(rate(m))}</title></path>`;
+    if(g.code===sel){selPath=e;let big=g.p[0][0];g.p.forEach(pl=>{if(pl[0].length>big.length)big=pl[0]});let cx=0,cy=0;big.forEach(([x,y])=>{cx+=x;cy+=y});const lw=m.name.length*13/2+6;lab=`<text x="${Math.min(Math.max(X(cx/big.length),lw),W-lw).toFixed(1)}" y="${Y(cy/big.length).toFixed(1)}" text-anchor="middle">${esc(m.name)}</text>`}else h+=e});
+  if(dots){const r=W<520?1.3:1.9;D.dots.forEach(([la,lo,c,sv])=>{if(!sv.some(i=>mode.idx.includes(i))||D.byCode[c]?.off)return;h+=`<circle cx="${X(lo).toFixed(1)}" cy="${Y(la).toFixed(1)}" r="${r}" fill="var(--dot)" fill-opacity=".6" pointer-events="none"/>`})}
+  s.innerHTML=h+selPath+lab;
+  $('legend').innerHTML=`<div>子ども1万人あたり件数</div><div class="lbar"><i style="background:var(--zero)"></i>${[1,2,3,4,5].map(i=>`<i style="background:var(--t${i})"></i>`).join('')}</div><div class="lnum"><span>0</span><span>〜${fr(c[0])}</span>${[1,2,3].map(i=>`<span>${fr(c[i-1])}〜</span>`).join('')}<span>${fr(c[3])}〜</span></div>`;
+}
+function stat(l,v,u,s){return`<div><span>${esc(l)}</span><strong>${esc(v)}</strong><em>${esc(u)}</em>${s?`<small>${esc(s)}</small>`:''}</div>`}
+function head(){
+  const ms=live().filter(m=>m.child>0).sort((a,b)=>rate(a)-rate(b)),lo=ms[0],hi=ms[ms.length-1],nz=ms.filter(m=>rate(m)===0).length;
+  const all=D.munis,tot=all.reduce((a,m)=>a+val(m),0),ch=all.reduce((a,m)=>a+m.child,0),sh=n=>n.replace(/^.+?郡(?=.)/,'');
+  $('title').textContent=`${D.pref}の${mode.s}`;
+  $('stats').innerHTML=stat(`${D.pref}全体`,fr(tot/ch*1e4),'件','子ども1万人あたり')+stat('件数',fmt(tot),'件','')+stat('最多',fr(rate(hi)),'件',sh(hi.name))+(nz>1?stat('0件の市区町村',String(nz),'か所',''):stat('最少',fr(rate(lo)),'件',sh(lo.name)));
+  $('sub').textContent=`${mode.l}｜子ども＝0〜19歳｜事業所 ${D.asofJ}・人口 ${D.popJ}`;
+  document.title=`${D.pref}の障害児支援マップ（非公式）｜子ども1万人あたり指定件数`;
+}
+function rank(){
+  const ms=[...D.munis].filter(m=>m.child>0).sort((a,b)=>rate(b)-rate(a)),mx=Math.max(...ms.map(rate))||1;
+  const tot=D.munis.reduce((a,m)=>a+val(m),0),ch=D.munis.reduce((a,m)=>a+m.child,0),pr=tot/ch*1e4,n=ms.length;
+  const show=(m,i)=>n<=10||i<5||i>=n-5||m.code===sel;
+  const short=nm=>nm.replace(/^.+?郡(?=.)/,'');
+  const row=(code,name,r,v,cls)=>`<button type="button" class="row${cls}${code&&code===sel?' sel':''}" data-c="${code}" title="${esc(name)}"><b>${esc(short(name))}</b><span class="bar${r===0?' z':''}" style="width:${(r/mx*100).toFixed(1)}%"></span><span class="num">${fr(r)}</span><span class="num">${fmt(v)}</span></button>`;
+  let h=row('',D.pref+'全体',pr,tot,' pref'),hid=0;
+  ms.forEach((m,i)=>{if(!show(m,i)){hid++;h+=row(m.code,m.name,rate(m),val(m),' mid');return}if(hid){h+=`<div class="gap">… ${hid}市区町村 …</div>`;hid=0}h+=row(m.code,m.name,rate(m),val(m),'')});
+  $('rank').innerHTML=h;
+  $('more').textContent=$('rank').classList.contains('short')?`すべて表示（${n}市区町村）`:'上位・下位5件だけ表示';$('more').hidden=n<=10;
+}
+function detail(){
+  const m=D.byCode[sel];if(!m){$('detail').innerHTML=`<p class="sub">市区町村を選ぶと内訳を表示</p>`;return}
+  const ch=D.munis.reduce((a,x)=>a+x.child,0);
+  $('detail').innerHTML=`<h2>${esc(m.name)}</h2><p class="sub">子ども（0〜19歳）${fmt(m.child)}人｜（ ）内は${esc(D.pref)}全体</p>
+  <div class="figs">${D.svc.map((s,i)=>{const r=m.child?m.c[i]/m.child*1e4:0,pr=D.munis.reduce((a,x)=>a+x.c[i],0)/ch*1e4;return`<div><span>${esc(s)}</span><strong>${m.c[i]}</strong> 件<span>1万人あたり ${fr(r)}（${fr(pr)}）</span></div>`}).join('')}</div>
+  <p class="src">事業所を探すときは <a href="https://www.wam.go.jp/sfkohyoout/" rel="noopener">障害福祉サービス等情報検索（WAM NET）</a></p>`;
+}
+function chips(){$('chips').innerHTML=MODES.map(m=>`<button type="button" data-k="${m.k}" aria-pressed="${m===mode}">${esc(m.b||m.s)}</button>`).join('')}
+function render(){chips();head();draw();rank();detail();sync()}
+function pick(c){sel=c||null;render();if(c){const r=$('detail').getBoundingClientRect();if(r.top<0||r.top>innerHeight*.6)$('detail').scrollIntoView({block:'start'})}}
+$('pref').addEventListener('change',e=>{const v=e.target.value,i=mode.k!=='tsusho'?`?i=${mode.k}`:'';location.href=v?`${ROOT}p/${v}/index.html${i}`:`${ROOT}index.html`});
+if(PC){
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mode=MODES.find(m=>m.k===b.dataset.k);render()});
+$('map').addEventListener('click',e=>{const p=e.target.closest('.muni');if(p)pick(p.dataset.c)});
+$('rank').addEventListener('click',e=>{const b=e.target.closest('.row');if(b)pick(b.dataset.c)});
+$('dots').addEventListener('change',e=>{dots=e.target.checked;draw()});
+$('more').addEventListener('click',()=>{$('rank').classList.toggle('short');rank()});
+Promise.all([fetch(`${ROOT}data/${PC}.json`).then(r=>r.json()),fetch(`${ROOT}geo/${PC}.json`).then(r=>r.json())]).then(([d,g])=>{
+  D=d;G=g;D.byCode=Object.fromEntries(D.munis.map(m=>[m.code,m]));D.bb=bounds();
+  const[y,mo]=D.asof.split('-');D.asofJ=`${y}年${+mo}月末`;const[py,pm,pd]=D.popasof.split('-');D.popJ=`${py}年${+pm}月${+pd}日`;
+  const offs=D.munis.filter(m=>m.off);if(offs.length){const g={};offs.forEach(m=>(g[m.off]=g[m.off]||[]).push(m.name));$('offmap').textContent='地図外：'+Object.entries(g).map(([k,v])=>`${v.join('・')}（${k==='人口0'?'人口0':k+'。順位と表に掲載'}）`).join('／')}
+  if(sel&&!D.byCode[sel])sel=null;render();
+  const ro=new ResizeObserver(()=>{size();draw()});ro.observe($('fig').parentNode);size();draw();
+}).catch(()=>{$('sub').textContent='データを読み込めない。再読み込みするか、Webサーバー経由で開く'})}
+}
+</script>
+</body>
+</html>

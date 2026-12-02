@@ -1,0 +1,83 @@
+# 障害児支援マップ（非公式）
+
+> 全国の障害児支援事業所（児童発達支援・放課後等デイサービス・保育所等訪問支援・居宅訪問型児童発達支援・障害児相談支援）の指定件数を、都道府県・市区町村ごとに子ども（0〜19歳）1万人あたりで比較するデータと地図。事業所は2026年9月末時点、人口は2026年1月1日現在。サイト: https://katabami-oss.github.io/child-support-map-jp/
+
+指標: 指定件数÷子ども人口（0〜19歳）×10000。CSVの率の列は通所（児童発達支援＋放課後等デイサービス）。1か所で複数サービスを行う事業所はサービスごとに1件。元データの重複行もそのまま1件ずつ。市区町村は事業所の住所で集計（政令市は区単位）。医療型児童発達支援の指定は児童発達支援に含める。
+
+## ページ
+- [全国（都道府県の比較）](https://katabami-oss.github.io/child-support-map-jp/)
+- https://katabami-oss.github.io/child-support-map-jp/p/{都道府県コード2桁}/ : 都道府県ごとの地図・順位・表（例 [茨城県](https://katabami-oss.github.io/child-support-map-jp/p/08/)）。?i=サービス（tsusho, jihatsu, houde, houmon, soudan, all）・?m=市区町村コード で表示の状態を指定できる
+
+## データ
+- [都道府県別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/prefectures.csv): 都道府県ごとの指定件数・子ども人口・通所の1万人あたり件数
+- [北海道 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/01.csv)
+- [青森県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/02.csv)
+- [岩手県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/03.csv)
+- [宮城県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/04.csv)
+- [秋田県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/05.csv)
+- [山形県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/06.csv)
+- [福島県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/07.csv)
+- [茨城県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/08.csv)
+- [栃木県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/09.csv)
+- [群馬県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/10.csv)
+- [埼玉県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/11.csv)
+- [千葉県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/12.csv)
+- [東京都 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/13.csv)
+- [神奈川県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/14.csv)
+- [新潟県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/15.csv)
+- [富山県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/16.csv)
+- [石川県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/17.csv)
+- [福井県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/18.csv)
+- [山梨県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/19.csv)
+- [長野県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/20.csv)
+- [岐阜県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/21.csv)
+- [静岡県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/22.csv)
+- [愛知県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/23.csv)
+- [三重県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/24.csv)
+- [滋賀県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/25.csv)
+- [京都府 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/26.csv)
+- [大阪府 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/27.csv)
+- [兵庫県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/28.csv)
+- [奈良県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/29.csv)
+- [和歌山県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/30.csv)
+- [鳥取県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/31.csv)
+- [島根県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/32.csv)
+- [岡山県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/33.csv)
+- [広島県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/34.csv)
+- [山口県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/35.csv)
+- [徳島県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/36.csv)
+- [香川県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/37.csv)
+- [愛媛県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/38.csv)
+- [高知県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/39.csv)
+- [福岡県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/40.csv)
+- [佐賀県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/41.csv)
+- [長崎県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/42.csv)
+- [熊本県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/43.csv)
+- [大分県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/44.csv)
+- [宮崎県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/45.csv)
+- [鹿児島県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/46.csv)
+- [沖縄県 市区町村別CSV](https://katabami-oss.github.io/child-support-map-jp/csv/47.csv)
+- [index.json](https://katabami-oss.github.io/child-support-map-jp/index.json): 都道府県ごとの集計。prefs[]: code, pref, munis（市区町村数）, c（svc の添字順の指定件数）, child（0〜19歳人口）
+- [data/08.json](https://katabami-oss.github.io/child-support-map-jp/data/08.json) など data/{都道府県コード2桁}.json: 市区町村別の件数と事業所の点
+- [geo/08.json](https://katabami-oss.github.io/child-support-map-jp/geo/08.json) など geo/{都道府県コード2桁}.json: 市区町村の境界（code, name, p＝簡略化した多角形の配列 [経度, 緯度]）
+
+## JSONの形（data/XX.json）
+- svc: サービス名の配列。添字 0 児童発達支援 / 1 放課後等デイサービス / 2 保育所等訪問支援 / 3 居宅訪問型児童発達支援 / 4 障害児相談支援
+- munis[]: code（全国地方公共団体コード5桁）, name, child（0〜19歳人口）, c（svc の添字順の指定件数。件数はこれを使う）, off（あれば地図に描かない。値は理由で「離島」か「人口0」）
+- dots[]: 事業所ごとの点 [緯度, 経度, 市区町村コード, svc の添字の配列]。緯度経度は小数3桁（約100m）に丸めた表示用の値。同じ事業所の重複行は1つにまとめるので、件数の集計には使わない。丸めた結果、同じ座標に複数の点が重なることがある
+- 事業所の名称・住所・定員は収録しない。事業所を探すときは WAM NET の障害福祉サービス等情報検索（https://www.wam.go.jp/sfkohyoout/）を使う
+- creator・license・source・note: 作成者・ライセンス・出典・非公式の断り
+
+## 出典
+- 障害福祉サービス等情報公表システム（https://www.wam.go.jp/content/wamnet/pcpub/top/sfkopendata/）2026年9月末時点のオープンデータをもとに方喰 醇作成
+- 「【総計】令和8年住民基本台帳年齢階級別人口（市区町村別）」（総務省）（https://www.soumu.go.jp/main_content/000892953.xlsx）を加工して作成
+- 「国土数値情報（行政区域データ）」（国土交通省）（https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2025.html）をもとに方喰 醇作成
+
+## ライセンス
+- コード: MIT（[LICENSE](https://katabami-oss.github.io/child-support-map-jp/LICENSE)）
+- データ: CC BY 4.0（[DATA-LICENSE.md](https://katabami-oss.github.io/child-support-map-jp/DATA-LICENSE.md)）。WAM由来部分は障害福祉サービス等情報公表システム利用規約（PDL1.0準拠）に従う。再配布するときは上の出典を表示する
+- 作成: 方喰 醇（katabami-oss）
+
+## 注意
+- 非公式。国・自治体・厚生労働省・総務省・国土交通省・独立行政法人福祉医療機構が作成・確認したものではない。
+- 市区町村の境界をまたぐ利用は反映していない。値は目安。
