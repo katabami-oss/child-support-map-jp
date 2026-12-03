@@ -12,31 +12,36 @@
 <link rel="alternate" type="text/csv" href="../../csv/20.csv" title="市区町村別データ（CSV）">
 <link rel="describedby" href="../../llms.txt">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "@id": "https://katabami-oss.github.io/child-support-map-jp/p/20/", "url": "https://katabami-oss.github.io/child-support-map-jp/p/20/", "name": "長野県の障害児支援マップ（非公式）｜子ども1万人あたり指定件数", "description": "個人が作成した非公式のデータ。長野県の77市区町村ごとに、児童発達支援・放課後等デイサービスなど障害児支援の指定件数を子ども（0〜19歳）1万人あたりで比較。事業所 2026年9月末時点。", "inLanguage": "ja", "spatialCoverage": "長野県", "temporalCoverage": "2026-09-30", "keywords": ["障害児支援", "児童発達支援", "放課後等デイサービス", "保育所等訪問支援", "障害児相談支援", "オープンデータ", "長野県"], "creator": {"@type": "Person", "name": "方喰 醇", "alternateName": "katabami-oss", "url": "https://github.com/katabami-oss"}, "license": ["https://creativecommons.org/licenses/by/4.0/", "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"], "isAccessibleForFree": true, "variableMeasured": ["児童発達支援の指定件数", "放課後等デイサービスの指定件数", "保育所等訪問支援の指定件数", "居宅訪問型児童発達支援の指定件数", "障害児相談支援の指定件数", "子ども人口（0〜19歳）", "子ども1万人あたり指定件数"], "isBasedOn": ["https://www.wam.go.jp/content/wamnet/pcpub/top/sfkopendata/", "https://www.soumu.go.jp/main_content/000892953.xlsx", "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2025.html"], "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://katabami-oss.github.io/child-support-map-jp/csv/20.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://katabami-oss.github.io/child-support-map-jp/data/20.json"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#545d68,#9aa7ad);--rule:light-dark(#dfe3e6,#2f4249);--panel:light-dark(#f4f7f7,#132024);--t1:light-dark(#d7ecea,#2a4f53);--t2:light-dark(#9fd0cb,#2f6f72);--t3:light-dark(#5aa9a3,#3c9497);--t4:light-dark(#1f7f7d,#62c2bf);--t5:light-dark(#0b5d63,#a6ebe5);--zero:#c1121f;--dot:light-dark(#14161a,#f2f5f6);--acc:light-dark(#0b5d63,#8fe0da);--line:light-dark(#ffffff,#3d545c)}
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f2,#0d1416);--card:light-dark(#ffffff,#132024);--edge:light-dark(#2b3034,#4a6068);--band:light-dark(#e3f1ea,#15282a);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#545d68,#9aa7ad);--rule:light-dark(#dfe3e6,#2f4249);--panel:light-dark(#ffffff,#132024);--t1:light-dark(#d7ecea,#2a4f53);--t2:light-dark(#9fd0cb,#2f6f72);--t3:light-dark(#5aa9a3,#3c9497);--t4:light-dark(#1f7f7d,#62c2bf);--t5:light-dark(#0b5d63,#a6ebe5);--zero:light-dark(#8a939b,#7d8c92);--dot:light-dark(#14161a,#f2f5f6);--acc:light-dark(#0b5d63,#8fe0da);--line:light-dark(#ffffff,#3d545c)}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;margin:0;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 "Zen Kaku Gothic New",system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;letter-spacing:.02em;margin:0;overflow-x:clip}
+.hero{background:var(--band);border-radius:0 0 50% 50%/0 0 clamp(28px,6vw,90px) clamp(28px,6vw,90px);padding-bottom:clamp(24px,4vw,44px);margin-bottom:16px}
 a{color:var(--acc)}
 .wrap{max-width:1280px;margin:0 auto;padding-left:max(16px,4vw,env(safe-area-inset-left,0px));padding-right:max(16px,4vw,env(safe-area-inset-right,0px))}
-header.top{border-bottom:1px solid var(--rule);padding-block:10px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
-.brand{font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
+header.top{padding-block:14px 6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.brand{font-weight:900;font-size:16px;text-decoration:none;color:var(--ink)}
 .unoff{font-weight:400;font-size:12px;color:var(--mute);margin-left:4px}
 .pick{display:flex;align-items:center;gap:8px;margin-left:auto;font-size:14px}
-select{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
-h1{font-size:clamp(21px,3vw,34px);line-height:1.3;margin:16px 0 4px;font-weight:700}
+select{font:inherit;font-size:16px;padding:8px 12px;border:1.5px solid var(--edge);border-radius:12px;background:var(--card);color:var(--ink);min-height:44px}
+h1{font-size:clamp(24px,3.4vw,40px);line-height:1.3;margin:20px 0 4px;font-weight:900;letter-spacing:.04em}
+.lead{font-size:clamp(15px,1.8vw,18px);font-weight:700;margin:0}
 .nw{white-space:nowrap}
 .sub{color:var(--mute);font-size:13px;margin:0 0 12px}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0 8px}
-.stats div{background:var(--panel);border-radius:6px;padding:8px 12px}
+.stats div{background:var(--card);border:1.5px solid var(--edge);border-radius:16px;padding:10px 14px}
 .stats span{display:block;font-size:12px;color:var(--mute)}
-.stats strong{font-size:clamp(18px,2.4vw,26px);font-variant-numeric:tabular-nums;white-space:nowrap}
+.stats strong{font-size:clamp(20px,2.6vw,28px);font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap}
 .stats em{font-style:normal;font-size:13px;margin-left:2px}
 .stats small{display:block;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
-.chips button{font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:40px;cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--t5);border-color:var(--t5);color:var(--bg)}
+.chips button{font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--edge);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:40px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--t5);border-color:var(--t5);color:var(--card)}
 .grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;align-items:start}
 .fig{position:relative;height:420px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y pinch-zoom}
@@ -44,7 +49,8 @@ svg text{paint-order:stroke;stroke:var(--bg);stroke-width:3px;font-size:13px;fon
 .muni{stroke:var(--line);stroke-width:.6;cursor:pointer}
 .muni.sel{stroke:var(--acc);stroke-width:2.4}
 .legend{margin:6px 0 0;font-size:12px;color:var(--mute)}
-.lbar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));height:12px;border-radius:2px;overflow:hidden}
+.lbar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));height:14px;border-radius:999px;overflow:hidden;border:1px solid var(--edge)}
+.lbar .hz{background:repeating-linear-gradient(45deg,var(--card) 0 3px,var(--zero) 3px 5px)}
 .lnum{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));font-variant-numeric:tabular-nums}
 .lnum span{text-align:center;white-space:nowrap}
 .src{font-size:12px;color:var(--mute);margin:6px 0 0}
@@ -55,20 +61,21 @@ svg text{paint-order:stroke;stroke:var(--bg);stroke-width:3px;font-size:13px;fon
 .rank{max-height:min(78vh,760px);overflow-y:auto;scrollbar-gutter:stable}
 .rankhead{overflow-y:hidden;scrollbar-gutter:stable}
 .row{padding:6px 2px;border-bottom:1px solid var(--rule);font-size:14px;cursor:pointer;width:100%;background:none;border-left:0;border-right:0;border-top:0;color:inherit;font-family:inherit;text-align:left;min-height:40px}
-.row.pref{background:var(--panel);font-weight:600;position:sticky;top:0;z-index:1}
+.row.pref{background:var(--card);font-weight:600;position:sticky;top:0;z-index:1}
 .row.sel{outline:2px solid var(--acc);outline-offset:-2px}
 .row b{font-weight:inherit;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bar{height:10px;background:var(--t4);border-radius:2px}
-.bar.z{background:none;border:1px dashed var(--zero);width:10px!important}
+.bar{height:10px;background:var(--t4);border-radius:999px}
+.bar.z{background:repeating-linear-gradient(45deg,var(--card) 0 2px,var(--zero) 2px 4px);border:1px solid var(--zero);width:12px!important}
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.more{font:inherit;font-size:14px;margin:8px 0;padding:8px 14px;min-height:44px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer;display:none}
+.more{font:inherit;font-size:14px;font-weight:700;margin:8px 0;padding:8px 18px;min-height:44px;border:1.5px solid var(--edge);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer;display:none}
 .gap{font-size:12px;color:var(--mute);padding:4px 2px;border-bottom:1px solid var(--rule)}
-.detail{margin-top:16px;border-top:2px solid var(--ink);padding-top:12px}
-.detail h2{font-size:22px;margin:0 0 2px}
+.detail{margin-top:16px;background:var(--card);border:1.5px solid var(--edge);border-radius:20px;padding:14px 16px}
+.detail:empty{display:none}
+.detail h2{font-size:22px;font-weight:900;margin:0 0 2px}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:8px;margin:10px 0 14px}
-.figs div{background:var(--panel);border-radius:6px;padding:8px 12px}
+.figs div{background:var(--bg);border-radius:12px;padding:8px 12px}
 .figs span{display:block;font-size:12px;color:var(--mute)}
-.figs strong{font-size:22px;font-variant-numeric:tabular-nums}
+.figs strong{font-size:22px;font-weight:900;font-variant-numeric:tabular-nums}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:14px}
 caption{text-align:left;font-size:13px;color:var(--mute);padding-bottom:6px}
@@ -87,13 +94,16 @@ footer p{margin:0 0 8px}
 </style>
 </head>
 <body data-pref="20" data-root="../../">
+<div class="hero">
 <header class="top wrap">
   <a class="brand" href="../../index.html">障害児支援マップ<span class="unoff">（非公式・個人作成）</span></a>
   <label class="pick">都道府県<select id="pref" aria-label="都道府県を選ぶ"><option value="">全国（都道府県の比較）</option><optgroup label="北海道・東北"><option value="01">北海道</option><option value="02">青森県</option><option value="03">岩手県</option><option value="04">宮城県</option><option value="05">秋田県</option><option value="06">山形県</option><option value="07">福島県</option></optgroup><optgroup label="関東"><option value="08">茨城県</option><option value="09">栃木県</option><option value="10">群馬県</option><option value="11">埼玉県</option><option value="12">千葉県</option><option value="13">東京都</option><option value="14">神奈川県</option></optgroup><optgroup label="中部"><option value="15">新潟県</option><option value="16">富山県</option><option value="17">石川県</option><option value="18">福井県</option><option value="19">山梨県</option><option value="20" selected>長野県</option><option value="21">岐阜県</option><option value="22">静岡県</option><option value="23">愛知県</option></optgroup><optgroup label="近畿"><option value="24">三重県</option><option value="25">滋賀県</option><option value="26">京都府</option><option value="27">大阪府</option><option value="28">兵庫県</option><option value="29">奈良県</option><option value="30">和歌山県</option></optgroup><optgroup label="中国"><option value="31">鳥取県</option><option value="32">島根県</option><option value="33">岡山県</option><option value="34">広島県</option><option value="35">山口県</option></optgroup><optgroup label="四国"><option value="36">徳島県</option><option value="37">香川県</option><option value="38">愛媛県</option><option value="39">高知県</option></optgroup><optgroup label="九州・沖縄"><option value="40">福岡県</option><option value="41">佐賀県</option><option value="42">長崎県</option><option value="43">熊本県</option><option value="44">大分県</option><option value="45">宮崎県</option><option value="46">鹿児島県</option><option value="47">沖縄県</option></optgroup></select></label>
 </header>
+<div class="wrap"><h1 id="title">長野県の通所支援</h1>
+  <p class="lead">近くに通える場所はあるか。町ごとに見る</p></div>
+</div>
 <main class="wrap">
 <!--MAIN-->
-  <h1 id="title">長野県の通所支援</h1>
   <div class="stats" id="stats"><div><span>長野県全体</span><strong>15.5</strong><em>件</em><small>子ども1万人あたり</small></div><div><span>件数</span><strong>479</strong><em>件</em></div><div><span>最多</span><strong>89.3</strong><em>件</em><small>泰阜村</small></div><div><span>0件の市区町村</span><strong>31</strong><em>か所</em></div></div>
   <p class="sub" id="sub">通所（児童発達支援＋放課後等デイサービス）｜子ども＝0〜19歳｜事業所 2026年9月末・人口 2026年1月1日</p>
   <div class="chips" id="chips" role="group" aria-label="サービスを選ぶ"></div>
@@ -136,7 +146,7 @@ const rate=m=>m.child?val(m)/m.child*1e4:0;
 const fr=r=>r===0?'0':r.toFixed(1),fmt=n=>n.toLocaleString('ja-JP');
 const live=()=>D.munis.filter(m=>!m.off);
 function cuts(){const v=live().map(rate).filter(x=>x>0).sort((a,b)=>a-b);if(!v.length)return[0,0,0,0];return[.2,.4,.6,.8].map(p=>v[Math.floor(p*(v.length-1))])}
-function col(r,c){if(r===0)return'var(--zero)';return`var(--t${c.filter(t=>r>t).length+1})`}
+function col(r,c){if(r===0)return'url(#hz)';return`var(--t${c.filter(t=>r>t).length+1})`}
 function sync(){const u=new URLSearchParams();if(mode.k!=='tsusho')u.set('i',mode.k);if(sel)u.set('m',sel);const s=u.toString();history.replaceState(null,'',location.pathname+(s?'?'+s:''))}
 function bounds(){let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;const bb=r=>{let a=1e9,b=-1e9,c=1e9,d=-1e9;r.forEach(([x,y])=>{a=Math.min(a,x);b=Math.max(b,x);c=Math.min(c,y);d=Math.max(d,y)});return(b-a)*(d-c)};const ps=[];G.filter(g=>D.byCode[g.code]&&!D.byCode[g.code].off).forEach(g=>g.p.forEach(pl=>ps.push([pl[0],bb(pl[0])])));const big=Math.max(...ps.map(q=>q[1]));/* 本土から離れた小さな島（範囲の箱が最大の1/50未満）は範囲の計算から外す。描画はする */ps.filter(q=>q[1]>=big/50).forEach(([r])=>r.forEach(([x,y])=>{x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}));return{x0,x1,y0,y1,k:Math.cos((y0+y1)/2*Math.PI/180)}}
 function size(){const f=$('fig'),W=f.clientWidth;if(!W||W===lastW)return;lastW=W;const b=D.bb,asp=(b.y1-b.y0)/((b.x1-b.x0)*b.k);f.style.height=Math.round(Math.max(240,Math.min(W*asp+20,innerHeight*.72,760)))+'px'}
@@ -149,8 +159,8 @@ function draw(){
     const e=`<path class="muni${g.code===sel?' sel':''}" data-c="${g.code}" d="${d}" fill="${col(rate(m),c)}"><title>${esc(m.name)} ${fr(rate(m))}</title></path>`;
     if(g.code===sel){selPath=e;let big=g.p[0][0];g.p.forEach(pl=>{if(pl[0].length>big.length)big=pl[0]});let cx=0,cy=0;big.forEach(([x,y])=>{cx+=x;cy+=y});const lw=m.name.length*13/2+6;lab=`<text x="${Math.min(Math.max(X(cx/big.length),lw),W-lw).toFixed(1)}" y="${Y(cy/big.length).toFixed(1)}" text-anchor="middle">${esc(m.name)}</text>`}else h+=e});
   if(dots){const r=W<520?1.3:1.9;D.dots.forEach(([la,lo,c,sv])=>{if(!sv.some(i=>mode.idx.includes(i))||D.byCode[c]?.off)return;h+=`<circle cx="${X(lo).toFixed(1)}" cy="${Y(la).toFixed(1)}" r="${r}" fill="var(--dot)" fill-opacity=".6" pointer-events="none"/>`})}
-  s.innerHTML=h+selPath+lab;
-  $('legend').innerHTML=`<div>子ども1万人あたり件数</div><div class="lbar"><i style="background:var(--zero)"></i>${[1,2,3,4,5].map(i=>`<i style="background:var(--t${i})"></i>`).join('')}</div><div class="lnum"><span>0</span><span>〜${fr(c[0])}</span>${[1,2,3].map(i=>`<span>${fr(c[i-1])}〜</span>`).join('')}<span>${fr(c[3])}〜</span></div>`;
+  s.innerHTML=`<defs><pattern id="hz" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="var(--card)"/><line x1="0" y1="0" x2="0" y2="6" stroke="var(--zero)" stroke-width="2"/></pattern></defs>`+h+selPath+lab;
+  $('legend').innerHTML=`<div>子ども1万人あたり件数</div><div class="lbar"><i class="hz"></i>${[1,2,3,4,5].map(i=>`<i style="background:var(--t${i})"></i>`).join('')}</div><div class="lnum"><span>0</span><span>〜${fr(c[0])}</span>${[1,2,3].map(i=>`<span>${fr(c[i-1])}〜</span>`).join('')}<span>${fr(c[3])}〜</span></div>`;
 }
 function stat(l,v,u,s){return`<div><span>${esc(l)}</span><strong>${esc(v)}</strong><em>${esc(u)}</em>${s?`<small>${esc(s)}</small>`:''}</div>`}
 function head(){

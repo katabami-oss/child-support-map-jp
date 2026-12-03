@@ -122,15 +122,14 @@ rank = "".join(
     f'<a class="row" href="p/{p["code"]}/index.html" style="text-decoration:none"><b>{p["pref"]}</b><span class="bar" style="width:{rate(tsu(p), p["child"]) / mx * 100:.1f}%"></span>'
     f'<span class="num">{fr(rate(tsu(p), p["child"]))}</span><span class="num">{tsu(p):,}</span></a>' for p in ps)
 lo_p, hi_p = ps[-1], ps[0]
-main = (f'<h1>障害児支援の通所支援　都道府県別</h1>'
-        f'<div class="stats">{stat("全国", fr(rate(T_ALL, C_ALL)), "件", "子ども1万人あたり")}{stat("件数", f"{T_ALL:,}", "件")}'
+main = (f'<div class="stats">{stat("全国", fr(rate(T_ALL, C_ALL)), "件", "子ども1万人あたり")}{stat("件数", f"{T_ALL:,}", "件")}'
         f'{stat("最多", fr(rate(tsu(hi_p), hi_p["child"])), "件", hi_p["pref"])}{stat("最少", fr(rate(tsu(lo_p), lo_p["child"])), "件", lo_p["pref"])}</div>'
         f'<p class="sub">通所（児童発達支援＋放課後等デイサービス）｜子ども＝0〜19歳｜事業所 {ASOF}・人口 {POPASOF}｜都道府県を選ぶと市区町村別の地図</p>'
         f'<div class="rankhead"><span>都道府県</span><span></span><span class="num">1万人あたり</span><span class="num">件数</span></div>{rank}'
         f'<div class="dl"><a href="csv/prefectures.csv" download>都道府県別データ（CSV）</a><a href="llms.txt">llms.txt</a></div>')
 TOPDESC = f"全国の障害児支援（児童発達支援・放課後等デイサービス・保育所等訪問支援・居宅訪問型児童発達支援・障害児相談支援）の指定件数を、都道府県・市区町村ごとに子ども（0〜19歳）1万人あたりで比較する地図とデータ。指標は指定件数÷子ども人口×1万。事業所 {ASOF}時点、人口 {POPASOF}現在。"
 top = fill(T, TITLE="障害児支援マップ（非公式）｜都道府県・市区町村別の指定件数", DESC=e("個人作成の非公式マップ。" + TOPDESC), CANON=BASE, CSV_TITLE="都道府県別データ（CSV）",
-           ROOT="./", PCODE="", OPTIONS=options(""), ASOF=ASOF, POPASOF=POPASOF, CSV="csv/prefectures.csv", JSON="index.json",
+           ROOT="./", PCODE="", OPTIONS=options(""), H1='障害児支援の通所支援　<span class="nw">都道府県別</span>', ASOF=ASOF, POPASOF=POPASOF, CSV="csv/prefectures.csv", JSON="index.json",
            JSONLD=jsonld("障害児支援マップ（非公式） 都道府県別の指定件数と子ども人口", TOPDESC, BASE, "csv/prefectures.csv", "index.json", "日本"))
 a, b = top.index("<!--MAIN-->"), top.index("<!--/MAIN-->")
 top = top[:a] + main + top[b:]
